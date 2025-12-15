@@ -1,0 +1,22 @@
+Folder ini untuk file musik background.
+
+Tambahkan file musik dengan nama:
+- background-music.mp3 (format utama)
+- background-music.ogg (backup format)
+
+Rekomendasi musik:
+- Lagu instrumental yang calm/chill
+- Durasi 3-5 menit (akan loop otomatis)
+- Volume tidak terlalu keras
+- Format MP3 atau OGG
+
+Contoh musik yang cocok:
+- Lo-fi hip hop
+- Ambient music
+- Acoustic instrumental
+- Piano instrumental
+
+Tips:
+- Ukuran file jangan terlalu besar (max 10MB)
+- Kualitas audio 128kbps sudah cukup untuk web
+- Test di berbagai browser untuk kompatibilitas

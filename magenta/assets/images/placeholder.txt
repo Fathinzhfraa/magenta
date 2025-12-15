@@ -1,0 +1,15 @@
+Folder ini untuk foto-foto kenangan magang kamu.
+
+Ganti file berikut dengan foto asli:
+- photo1.jpg (First day jitters)
+- photo2.jpg (Team lunch)
+- photo3.jpg (Project presentation)
+- photo4.jpg (Coffee breaks)
+- photo5.jpg (Late night coding)
+- photo6.jpg (Celebration time)
+
+Tips:
+- Gunakan format JPG atau PNG
+- Ukuran optimal: 800x600px atau lebih
+- Nama file harus sama dengan yang ada di HTML
+- Bisa tambah lebih banyak foto dengan mengedit HTML

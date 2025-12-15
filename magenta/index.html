@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>6 Months, 35 Stories</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        /* Lightbox Styles */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            opacity: 0;
+            animation: fadeIn 0.3s ease forwards;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+        }
+
+        .lightbox img {
+            max-width: 100%;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox-close:hover {
+            opacity: 0.7;
+        }
+
+        .lightbox-caption {
+            color: white;
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- WELCOME SCREEN -->
+    <div id="welcome-screen" class="welcome-container">
+        <div class="welcome-content">
+            <div class="welcome-header">
+                <h1>🎓</h1>
+                <h2>6 Months,there's a lot of memories</h2>
+                <p><em>From strangers to family.</em></p>
+            </div>
+            
+            <div class="welcome-message">
+                <p>🎧 Jangan lupa dengerin pake headset ya!</p>
+                <p>Biar lebih berasa vibes-nya</p>
+            </div>
+            
+            <button id="start-experience" class="start-btn">
+                <span class="btn-icon">🎵</span>
+                <span class="btn-text">Play Music & Enter</span>
+                <div class="btn-bg"></div>
+            </button>
+        </div>
+        
+        <div class="welcome-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT (Hidden initially) -->
+    <div id="main-content" class="hidden">
+        <!-- MUSIC CONTROLS -->
+        <div id="music-controls" class="music-player">
+            <button id="music-toggle" class="music-btn">
+                <span class="music-icon">🎵</span>
+                <span class="music-text">Play Music</span>
+            </button>
+            <div class="volume-control">
+                <input type="range" id="volume-slider" min="0" max="100" value="50">
+            </div>
+        </div>
+
+        <!-- HERO SECTION -->
+    <header id="hero">
+        <h1>6 Months, 35 Stories</h1>
+        <p><em>From strangers to family.</em></p>
+        <p>
+            Six months ago, we started as strangers.
+            Today, we leave with memories we will always carry.
+        </p>
+        <a href="#journey">Enter the Memories</a>
+    </header>
+
+
+    <!-- JOURNEY SECTION -->
+    <section id="journey">
+        <h2>The Journey We Shared</h2>
+        <p>
+            Six months of learning, struggling, laughing, and growing together.
+            What started as a mandatory internship slowly became
+            a space filled with stories, support, and friendship.
+        </p>
+    </section>
+
+
+    <!-- TIMELINE SECTION -->
+    <section id="timeline">
+        <h2>Six Months in Frames</h2>
+        <ul>
+            <li><strong>Month 1</strong> — Awkward beginnings & first impressions</li>
+            <li><strong>Month 2</strong> — Learning the rhythm & adapting</li>
+            <li><strong>Month 3</strong> — Deadlines, pressure, teamwork</li>
+            <li><strong>Month 4</strong> — Growth & confidence</li>
+            <li><strong>Month 5</strong> — Stronger bonds</li>
+            <li><strong>Month 6</strong> — Gratitude & goodbye</li>
+        </ul>
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+    <section id="gallery">
+        <h2>Captured Moments</h2>
+        <p class="gallery-subtitle">Click on each photo to see the story behind it</p>
+        
+        <div class="gallery-grid">
+            <!-- Photo 1: First Day -->
+            <div class="photo-card" data-message="The first day we walked into this office, we were complete strangers. Nervous smiles, awkward introductions, and that overwhelming feeling of starting something new. Little did we know, this was the beginning of something beautiful. From strangers to colleagues, from colleagues to friends, and from friends to family." data-date="Month 1" data-location="Office">
+                <img src="assets/images/photo1.jpg" alt="First Day at Office">
+                <div class="photo-overlay">
+                    <div class="photo-badge">📅 Month 1</div>
+                    <h3>Opening Magenta</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+            
+            <!-- Photo 2: First Laughs Together -->
+            <div class="photo-card" data-message="The moment we first laughed together - really laughed. Someone cracked a joke, and suddenly the awkward silence turned into genuine laughter. This was when we realized we weren't just coworkers anymore. The ice was broken, the walls came down, and we discovered that work could actually be fun when you're with the right people. From this moment on, smiles came easier and conversations flowed naturally." data-date="Month 2" data-location="Office">
+                <img src="assets/images/photo2.jpg" alt="First Laughs Together">
+                <div class="photo-overlay">
+                    <div class="photo-badge">😄 Month 2</div>
+                    <h3>Hangout Together</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+            
+            <!-- Photo 3: Project Presentation -->
+            <div class="photo-card" data-message="Behind this single photo lies a long process, hard work, and irreplaceable togetherness. We came as individuals, grew as a team, and returned carrying values we will remember for a lifetime. It’s not just about the time we spent, but about the values, lessons, and togetherness that will continue to live in every step we take ahead. One journey, a million meanings.." data-date="Month 3" data-location="office">
+                <img src="assets/images/photo3.jpg" alt="Project Presentation">
+                <div class="photo-overlay">
+                    <div class="photo-badge">💼 Month 3</div>
+                    <h3>Our Team</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+            
+            <!-- Photo 4: Coffee Breaks -->
+            <div class="photo-card" data-message=" Amid laughter, fatigue, and the camera flash,  
+we captured one thing:  
+simple togetherness, yet unforgettable.  
+That day may have been ordinary,  
+but the people in this photo made it special.  
+Thank you for the moments that will always live in memory.  
+Not every moment needs to be planned.  
+Some are simply lived,  
+then kept forever in a single photo." data-date="Month 4" data-location="PT PIM">
+                <img src="assets/images/photo4.jpg" alt="Coffee Breaks">
+                <div class="photo-overlay">
+                    <div class="photo-badge">☕ Month 4</div>
+                    <h3>Semarak Kemerdekaan</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+            
+            <!-- Photo 5: Late Night Coding -->
+            <div class="photo-card" data-message="A moment celebrated together,  
+not to be remembered for a short time,  
+but to be kept forever. We come with our own roles,  
+returning with the same story:  
+togetherness that is irreplaceable.  
+Here, laughter, exhaustion, and pride meet in a single frame.." data-date="Month 5" data-location="PT PIM">
+                <img src="assets/images/photo5.jpg">
+                <div class="photo-overlay">
+                    <div class="photo-badge">🌙 Month 5</div>
+                    <h3>Hut RI</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+            
+            <!-- Photo 6: Celebration -->
+            <div class="photo-card" data-message="In this photo, we sit neatly and smile as if everything is fine. Yet behind those smiles, there's a feeling that's hard to explain—about time passing too quickly, about a togetherness that must slowly be let go. Days that once felt ordinary have now turned into memories that we secretly long to repeat. We were once in the same room, sharing small stories, the same fatigue, spontaneous laughter, and habits that unknowingly became home. Now it all stops in one moment, in one photo, as a reminder that we once grew together. Not all meetings are meant to be forever, but this togetherness will always have its own place in our memories. If one day we look at this photo again, hopefully what remains is not only a feeling of longing, but also gratitude for having been part of such a meaningful story." data-date="Month 6" data-location="NYZ Studio">
+                <img src="assets/images/photo6.jpg" alt="Celebration Time">
+                <div class="photo-overlay">
+                    <div class="photo-badge">🎉 Month 6</div>
+                    <h3>Studio, Our Team</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+            
+            <!-- Photo 7: Candid Moment -->
+            <div class="photo-card" data-message="Sometimes, togetherness doesn't need many words, just laughter and these faces that make everything feel lighter. These are moments that can never be replaced—friends who are always there, joking around, confiding in each other, and not caring about time. These aren't just photos, but memories that will always be cherished. We all have our own stories, but the most important thing is our journey together, going through colorful days. May this togetherness never fade, okay!." data-date="Random Photos" data-location="Takengon">
+                <img src="assets/images/photo7.jpg">
+                <div class="photo-overlay">
+                    <div class="photo-badge">📸 Random</div>
+                    <h3>Random</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+            
+            <!-- Photo 8: Team Building -->
+            <div class="photo-card" data-message="The weather is cloudy, but our hearts are all full of laughter. This photo is not just a picture, but a moment that reminds us how much fun it is to have an adventure with friends. From casual walks to exciting conversations, every second is a memory that will never be forgotten. Everyone here, not just friends, but family who is always there every step of the way. Who would have thought, in this peaceful place, we would actually make memories that will last forever!"." data-date="Special Day" data-location="Outdoor">
+                <img src="assets/images/photo8.jpg" alt="Takengon Moment">
+                <div class="photo-overlay">
+                    <div class="photo-badge">🏃‍♂️ Special</div>
+                    <h3>Takengon Moment</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+            <div class="photo-card" data-message="Sometimes, we never know that the beautiful moments we are experiencing will become memories that will be cherished for a lifetime. Like this photo, which captures our togetherness in one frame, but is filled with stories, laughter, and such warm feelings. Even though the night sky is not always clear, our togetherness always lights up our hearts. Time does force us to walk our own paths, and separation comes without us planning. But even so, the beautiful memories we make in every second of our journey together will continue to live in each of our hearts. Maybe later we will have distance, new stories, or different steps, but these memories will still unite us in every second. These faces, these laughter, are part of our story that will never fade. Thank you for every laugh, every togetherness, and every support we have shared. This is not the end, this is just the beginning of memories that will continue to strengthen us. Maybe we don't know when our paths will cross again, but we know that these memories will always be there, a part of who we are." data-date="Special Day" data-location="Outdoor">
+                <img src="assets/images/photo9.jpg" alt="Special Day">
+                <div class="photo-overlay">
+                    <div class="photo-badge">🏃‍♂️ Special</div>
+                    <h3>Celebrate</h3>
+                    <p>Click to see the story</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- FINAL LETTER -->
+    <section id="final-letter">
+        <h2>A Letter for All of You</h2>
+        <p>
+            This is not the goodbye we hoped for,
+            but it is a goodbye filled with gratitude.
+            Thank you for being part of a chapter
+            that will always stay with us.
+        </p>
+        <p>
+            Wherever life takes us next,
+            may we meet again as better versions of ourselves.
+        </p>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p><em>Not the end, just a pause.</em></p>
+        <p>— Made by thisis.patt 🤍</p>
+    </footer>
+
+    </div> <!-- End main-content -->
+
+    <!-- AUDIO ELEMENT -->
+    <audio id="background-music" loop>
+        <source src="assets/audio/nadhif.mp3" type="audio/mpeg">
+        <!-- Backup online music for testing -->
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
